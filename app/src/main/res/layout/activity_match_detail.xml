@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/sportsync_navy">
+
+    <!-- Top banner -->
+    <LinearLayout
+        android:id="@+id/detailBanner"
+        android:layout_width="match_parent"
+        android:layout_height="180dp"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="@color/sportsync_accent_orange">
+
+        <TextView
+            android:id="@+id/detailSportEmoji"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⚽"
+            android:textSize="64sp" />
+
+        <TextView
+            android:id="@+id/detailTimestampBadge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TODAY"
+            android:textColor="@color/sportsync_navy"
+            android:textSize="13sp"
+            android:fontFamily="@font/bebas_neue"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:paddingTop="4dp"
+            android:paddingBottom="4dp"
+            android:background="#1F2937"
+            android:layout_marginTop="8dp" />
+    </LinearLayout>
+
+    <!-- Back button -->
+    <ImageButton
+        android:id="@+id/btnBack"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:layout_margin="12dp"
+        android:src="@drawable/ic_home"
+        android:background="#66000000"
+        android:padding="8dp"
+        app:tint="@color/white"
+        android:contentDescription="Back" />
+
+    <!-- Options menu button -->
+    <ImageButton
+        android:id="@+id/btnOptions"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:layout_margin="12dp"
+        android:layout_gravity="top|end"
+        android:src="@drawable/ic_settings"
+        android:background="#66000000"
+        android:padding="8dp"
+        app:tint="@color/white"
+        android:contentDescription="Options" />
+
+    <!-- Scrollable content card -->
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="160dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="100dp">
+
+            <!-- Main info card -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                android:layout_marginTop="0dp"
+                app:cardBackgroundColor="#2D3748"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="8dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <!-- Title -->
+                    <TextView
+                        android:id="@+id/detailTitle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Match Title"
+                        android:textColor="@color/white"
+                        android:textSize="22sp"
+                        android:fontFamily="@font/audiowide"
+                        android:layout_marginBottom="4dp" />
+
+                    <!-- Sport · Gender -->
+                    <TextView
+                        android:id="@+id/detailSportGender"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Football · Male"
+                        android:textColor="@color/sportsync_accent_orange"
+                        android:textSize="13sp"
+                        android:fontFamily="@font/montserrat"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="16dp" />
+
+                    <!-- Divider -->
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="#3D4A5C"
+                        android:layout_marginBottom="16dp" />
+
+                    <!-- Venue -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_marginBottom="12dp">
+                        <TextView android:layout_width="28dp" android:layout_height="wrap_content"
+                            android:text="📍" android:textSize="18sp" />
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:orientation="vertical"
+                            android:layout_marginStart="10dp">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="VENUE" android:textColor="#6B7280" android:textSize="10sp"
+                                android:fontFamily="@font/bebas_neue" />
+                            <TextView android:id="@+id/detailVenue"
+                                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="Venue Name" android:textColor="@color/white"
+                                android:textSize="15sp" android:fontFamily="@font/montserrat"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Date -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_marginBottom="12dp">
+                        <TextView android:layout_width="28dp" android:layout_height="wrap_content"
+                            android:text="📅" android:textSize="18sp" />
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:orientation="vertical"
+                            android:layout_marginStart="10dp">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="DATE" android:textColor="#6B7280" android:textSize="10sp"
+                                android:fontFamily="@font/bebas_neue" />
+                            <TextView android:id="@+id/detailDate"
+                                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="Date" android:textColor="@color/white"
+                                android:textSize="15sp" android:fontFamily="@font/montserrat"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Time -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_marginBottom="12dp">
+                        <TextView android:layout_width="28dp" android:layout_height="wrap_content"
+                            android:text="⏰" android:textSize="18sp" />
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:orientation="vertical"
+                            android:layout_marginStart="10dp">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="TIME" android:textColor="#6B7280" android:textSize="10sp"
+                                android:fontFamily="@font/bebas_neue" />
+                            <TextView android:id="@+id/detailTime"
+                                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="Time" android:textColor="@color/white"
+                                android:textSize="15sp" android:fontFamily="@font/montserrat"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Organiser email -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+                        <TextView android:layout_width="28dp" android:layout_height="wrap_content"
+                            android:text="✉️" android:textSize="18sp" />
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:orientation="vertical"
+                            android:layout_marginStart="10dp">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="ORGANISER" android:textColor="#6B7280" android:textSize="10sp"
+                                android:fontFamily="@font/bebas_neue" />
+                            <TextView android:id="@+id/detailEmail"
+                                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="email@sportsync.com" android:textColor="#9CA3AF"
+                                android:textSize="13sp" android:fontFamily="@font/montserrat"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- JOIN button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/detailJoinButton"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                android:layout_marginTop="20dp"
+                android:text="JOIN THIS MATCH"
+                android:textSize="17sp"
+                android:fontFamily="@font/bebas_neue"
+                android:letterSpacing="0.1"
+                app:backgroundTint="@color/sportsync_accent_orange"
+                app:cornerRadius="16dp"
+                android:textColor="@color/sportsync_navy" />
+
+            <!-- Share / context actions -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                android:layout_marginTop="12dp">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnShare"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="8dp"
+                    android:text="Share"
+                    android:textColor="@color/white"
+                    android:fontFamily="@font/montserrat"
+                    android:textStyle="bold"
+                    app:strokeColor="#4B5563"
+                    app:cornerRadius="12dp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnMoreOptions"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:text="More Options"
+                    android:textColor="@color/white"
+                    android:fontFamily="@font/montserrat"
+                    android:textStyle="bold"
+                    app:strokeColor="#4B5563"
+                    app:cornerRadius="12dp" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

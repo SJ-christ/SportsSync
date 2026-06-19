@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1061335001365",
+    "project_id": "sportsync-43c2a",
+    "storage_bucket": "sportsync-43c2a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1061335001365:android:4752acd6b374065c9ea11c",
+        "android_client_info": {
+          "package_name": "com.example.sportsync"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1061335001365-kfes2srta42p5rsha0insrgijms64jdb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.sportsync",
+            "certificate_hash": "5823ce028fe18b1b27d1b8da2e7913fb007561cc"
+          }
+        },
+        {
+          "client_id": "1061335001365-t7fuenfci4ri2e1u2u5t7ltqktmt0k5i.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDp-GGWryX990hI865c5QGhLWuX0u1ICc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1061335001365-t7fuenfci4ri2e1u2u5t7ltqktmt0k5i.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

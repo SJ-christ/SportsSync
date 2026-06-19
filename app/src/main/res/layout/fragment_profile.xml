@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/sportsync_navy">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="100dp">
+
+        <!-- ── PROFILE HEADER CARD ── -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginTop="52dp"
+            android:layout_marginBottom="16dp"
+            app:cardBackgroundColor="#2D3748"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="10dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <!-- Orange banner strip at top -->
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="72dp"
+                    android:background="@color/sportsync_accent_orange">
+
+                    <!-- Subtle sport pattern text -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:text="⚽  🏀  🏏  🏸  🎾  🏆"
+                        android:textSize="20sp"
+                        android:alpha="0.25" />
+                </FrameLayout>
+
+                <!-- Avatar overlapping the banner — positioned with negative margin -->
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:layout_marginTop="-44dp">
+
+                    <!-- Circle background behind avatar -->
+                    <de.hdodenhof.circleimageview.CircleImageView
+                        android:id="@+id/profile_image"
+                        android:layout_width="88dp"
+                        android:layout_height="88dp"
+                        android:layout_gravity="center"
+                        android:src="@drawable/profile_avatar"
+                        app:civ_border_color="@color/sportsync_accent_orange"
+                        app:civ_border_width="3dp" />
+
+                    <!-- Camera edit icon badge -->
+                    <ImageView
+                        android:id="@+id/edit_avatar_icon"
+                        android:layout_width="26dp"
+                        android:layout_height="26dp"
+                        android:layout_gravity="center"
+                        android:layout_marginStart="56dp"
+                        android:layout_marginTop="56dp"
+                        android:src="@drawable/ic_settings"
+                        android:background="#F59E0B"
+                        android:padding="4dp"
+                        app:tint="@color/sportsync_navy" />
+                </FrameLayout>
+
+                <!-- Name -->
+                <TextView
+                    android:id="@+id/profile_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Athlete"
+                    android:textColor="@color/white"
+                    android:textSize="22sp"
+                    android:fontFamily="@font/audiowide"
+                    android:layout_marginTop="10dp" />
+
+                <!-- Bio -->
+                <TextView
+                    android:id="@+id/profile_bio"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Bio will appear here"
+                    android:textColor="#9CA3AF"
+                    android:textSize="13sp"
+                    android:fontFamily="@font/montserrat"
+                    android:textStyle="bold"
+                    android:gravity="center"
+                    android:paddingStart="24dp"
+                    android:paddingEnd="24dp"
+                    android:layout_marginTop="6dp" />
+
+                <!-- Sport + Skill badges -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="14dp"
+                    android:layout_marginBottom="24dp">
+
+                    <TextView
+                        android:id="@+id/profile_favorite_sport"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="⚽  Sport"
+                        android:textColor="@color/sportsync_navy"
+                        android:textSize="12sp"
+                        android:fontFamily="@font/bebas_neue"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="16dp"
+                        android:paddingTop="7dp"
+                        android:paddingBottom="7dp"
+                        android:background="#F59E0B"
+                        android:layout_marginEnd="10dp" />
+
+                    <TextView
+                        android:id="@+id/profile_skill_level"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Beginner"
+                        android:textColor="@color/white"
+                        android:textSize="12sp"
+                        android:fontFamily="@font/bebas_neue"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="16dp"
+                        android:paddingTop="7dp"
+                        android:paddingBottom="7dp"
+                        android:background="#374151" />
+                </LinearLayout>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- ── STATS ROW ── -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="24dp">
+
+            <!-- Matches -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="6dp"
+                app:cardBackgroundColor="#2D3748"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="4dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:paddingTop="16dp"
+                    android:paddingBottom="16dp">
+                    <TextView
+                        android:id="@+id/stat_matches_count"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0"
+                        android:textColor="@color/sportsync_accent_orange"
+                        android:textSize="30sp"
+                        android:fontFamily="@font/bebas_neue" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Matches"
+                        android:textColor="#9CA3AF"
+                        android:textSize="11sp"
+                        android:fontFamily="@font/montserrat"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Sports -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="6dp"
+                android:layout_marginEnd="6dp"
+                app:cardBackgroundColor="#2D3748"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="4dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:paddingTop="16dp"
+                    android:paddingBottom="16dp">
+                    <TextView
+                        android:id="@+id/stat_sports_count"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0"
+                        android:textColor="@color/sportsync_accent_orange"
+                        android:textSize="30sp"
+                        android:fontFamily="@font/bebas_neue" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Sports"
+                        android:textColor="#9CA3AF"
+                        android:textSize="11sp"
+                        android:fontFamily="@font/montserrat"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Venues -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="6dp"
+                app:cardBackgroundColor="#2D3748"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="4dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:paddingTop="16dp"
+                    android:paddingBottom="16dp">
+                    <TextView
+                        android:id="@+id/stat_venues_count"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0"
+                        android:textColor="@color/sportsync_accent_orange"
+                        android:textSize="30sp"
+                        android:fontFamily="@font/bebas_neue" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Venues"
+                        android:textColor="#9CA3AF"
+                        android:textSize="11sp"
+                        android:fontFamily="@font/montserrat"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+        </LinearLayout>
+
+        <!-- ── UPCOMING MATCHES HEADER ── -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="UPCOMING MATCHES"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                android:fontFamily="@font/audiowide" />
+
+            <TextView
+                android:id="@+id/upcoming_count_badge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textColor="@color/sportsync_navy"
+                android:textSize="13sp"
+                android:fontFamily="@font/bebas_neue"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:background="@color/sportsync_accent_orange" />
+        </LinearLayout>
+
+        <!-- ── EMPTY STATE (no joined matches) ── -->
+        <LinearLayout
+            android:id="@+id/upcoming_empty_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingTop="24dp"
+            android:paddingBottom="24dp"
+            android:visibility="visible">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🏟️"
+                android:textSize="48sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="No matches joined yet"
+                android:textColor="#9CA3AF"
+                android:textSize="15sp"
+                android:fontFamily="@font/montserrat"
+                android:textStyle="bold"
+                android:layout_marginTop="10dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Go to Events tab and join a match!"
+                android:textColor="#4B5563"
+                android:textSize="12sp"
+                android:fontFamily="@font/montserrat"
+                android:textStyle="bold"
+                android:layout_marginTop="4dp" />
+        </LinearLayout>
+
+        <!-- ── JOINED MATCHES (dynamic cards go here) ── -->
+        <LinearLayout
+            android:id="@+id/upcoming_matches_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:visibility="gone" />
+
+        <!-- ── EDIT PROFILE BUTTON ── -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/edit_profile_button"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginTop="28dp"
+            android:text="EDIT PROFILE"
+            android:textColor="@color/sportsync_navy"
+            android:fontFamily="@font/audiowide"
+            android:textSize="15sp"
+            app:backgroundTint="@color/sportsync_accent_orange"
+            app:cornerRadius="14dp" />
+
+        <!-- ── LOGOUT BUTTON ── -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/logout_button"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginTop="12dp"
+            android:text="LOGOUT"
+            android:textColor="#EF4444"
+            android:fontFamily="@font/audiowide"
+            android:textSize="15sp"
+            app:strokeColor="#EF4444"
+            app:strokeWidth="2dp"
+            app:cornerRadius="14dp" />
+
+    </LinearLayout>
+</ScrollView>

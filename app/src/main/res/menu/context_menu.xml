@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/ctx_join"
+        android:icon="@drawable/ic_events"
+        android:title="Join Match" />
+    <item
+        android:id="@+id/ctx_details"
+        android:icon="@drawable/ic_home"
+        android:title="View Details" />
+    <item
+        android:id="@+id/ctx_share"
+        android:icon="@drawable/ic_notifications"
+        android:title="Share" />
+</menu>

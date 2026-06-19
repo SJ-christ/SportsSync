@@ -1,0 +1,53 @@
+<resources>
+
+    <string name="app_name">Sportsync</string>
+    <string name="terms_and_conditions">I agree to Terms &amp; Conditions</string>
+    <string name="welcome_athlete">Welcome, Athlete!</string>
+
+    <string name="upcoming_matches">Upcoming Matches</string>
+    <string name="football_match_saturday">Football Match this Saturday</string>
+    <string name="basketball_tournament">Basketball Tournament</string>
+
+    <string name="featured_players">Featured Players</string>
+
+    <string name="sovel_jaison">Sovel Jaison</string>
+    <string name="sovel_jaison_description">
+        Experienced football player with a passion for teamwork.
+    </string>
+
+    <string name="find_a_match">Find a Match</string>
+    <string name="join_existing_games">
+        Join existing games happening around you.
+    </string>
+
+    <!-- Create Profile Screen -->
+
+    <string name="create_your_profile">Create Your Profile</string>
+
+    <string name="label_full_name">Full Name</string>
+    <string name="hint_full_name">Enter your full name</string>
+
+    <string name="label_bio">Bio</string>
+    <string name="hint_bio">Tell us something about your sporting life</string>
+
+    <string name="label_favorite_sport">Favorite Sport</string>
+    <string name="hint_favorite_sport">e.g., Football, Basketball</string>
+
+    <string name="label_skill_level">Skill Level</string>
+    <string name="hint_skill_level">Beginner, Intermediate, Advanced</string>
+
+    <string name="button_save_profile">Save Profile</string>
+
+    <string name="profile_saved_successfully">Profile saved successfully!</string>
+
+    <string name="error_full_name_empty">Full name cannot be empty.</string>
+    <string name="error_favorite_sport_empty">Favorite sport cannot be empty.</string>
+    <string name="error_skill_level_empty">Skill level cannot be empty.</string>
+
+    <!-- Firebase / Google Authentication -->
+
+    <string name="default_web_client_id" translatable="false">
+        1061335001365-t7fuenfci4ri2e1u2u5t7ltqktmt0k5i.apps.googleusercontent.com
+    </string>
+
+</resources>
